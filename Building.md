@@ -13,7 +13,7 @@ Requires:
 
 ![image](https://github.com/RyzenDew/Shipwright/assets/84041391/5bf99d05-d884-441e-890d-0f4ef21195a6)
 
-[Git scm](https://git-scm.com/download/win)
+[Git scm](https://git-scm.com/download/win) you need this installed!
 
 [Python](https://www.python.org/downloads/) Click Add to Path During install!
 
